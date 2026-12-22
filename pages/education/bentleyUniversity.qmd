@@ -1,0 +1,117 @@
+---
+title: "Bentley University Coursework"
+format: html
+editor: visual
+---
+
+# Bentley University Coursework
+
+I am currently pursuing an **M.S. in Accounting** and an **MBA** at Bentley
+University. The summaries below are based on Bentley's official graduate course
+catalog and describe how each course supports my accounting, finance, analytics,
+and management development.
+
+## CS 655 - Managing with Analytics: From Data to AI
+
+This course takes a management-focused view of analytics, data, and AI in
+business. It emphasizes framing ambiguous business problems, integrating data
+collection and AI into business processes, exploring and visualizing data,
+identifying actionable insights, and communicating results while considering
+privacy, security, transparency, and ethics.
+
+## GR 521 - Managerial Statistics
+
+Managerial Statistics develops the quantitative foundation for business
+decision-making. Bentley's catalog highlights numerical and graphical summaries,
+estimation and confidence intervals, hypothesis testing, regression, and
+potential projects involving data mining, Bayesian ideas, and model building.
+
+## GR 524 - Accounting for Decision-Making
+
+This course explains how managers use cost, cash-flow, and financial-reporting
+information to make decisions. It connects accounting principles and financial
+statement judgments with the interpretation of financial information, problem
+analysis, and evaluation of alternative solutions.
+
+## GR 523 - Marketing Management
+
+Marketing Management examines the creation, distribution, and sale of products
+and services. The course focuses on market and competitive analysis, customer
+behavior, and the design and implementation of product, pricing, promotion,
+distribution, and customer-service strategies in domestic and international
+markets.
+
+## GR 525 - Financial Statement Analysis for Decision-Making
+
+This course applies finance concepts and analytical tools to measuring firm
+performance and making value-creating investment decisions. Topics include
+financial statements, ratio analysis, financial planning, time value of money,
+capital budgeting, capital structure, cost of capital, and asset valuation.
+
+## GR 645 - Law, Ethics and Social Responsibility
+
+Law, Ethics and Social Responsibility prepares managers to recognize legal and
+ethical issues in business. The course covers contracts, sales, employment law,
+intellectual property, product liability, environmental concerns, dispute
+resolution, international perspectives, and the relationship between law,
+ethics, and corporate social responsibility.
+
+## AC 730 - Business Processes & Controls Assessment
+
+AC 730 examines organizational business processes and the information systems
+that enable them. It focuses on accounting information systems, information
+quality, emerging technology, internal controls, and the design and management
+of technology-enabled organizational change. For my project, I applied these
+ideas in a Power BI analysis of Boston public-safety spending, shootings,
+capital projects, and prevention grants; [download the AC 730 Boston Budget and
+Safety Power BI project package](../../powerbi/AC730-Boston-Budget-and-Safety-Final.zip)
+to review the supporting project materials.
+
+### Boston Spending and Crime Analysis
+
+This project uses Power BI to place Boston capital-budget planning, violence
+prevention grants, crime incidents, and shooting reports into one analytical
+view. The initial findings show why public-safety dashboards need careful
+context: prevention funding may be directed toward areas with more violence,
+so spending and incidents can move together without proving that one caused the
+other. The source data also covers different years and geographies, with gaps
+in some crime years and incomplete neighborhood-to-district matching. My
+conclusion is therefore descriptive rather than causal: the dashboard helps
+identify trends, compare districts, and flag questions for further analysis,
+while documenting the data limitations that must be resolved before evaluating
+program impact.
+
+- [Download the Power BI report file](../../powerbi/bentley-power-bi-project.pbix)
+- [Download the complete AC 730 project package](../../powerbi/AC730-Boston-Budget-and-Safety-Final.zip)
+
+## AC 770 - Data Analytics for Accountants
+
+AC 770 develops data-analytic thinking for accountants. Bentley describes the
+course as hands-on work with analytics tools and techniques that helps students
+translate accounting and business problems into actionable proposals for
+managers, data scientists, and other users of accounting information, with an
+emphasis on concepts rather than statistical algorithms.
+
+## FI 631 - Financial Modeling
+
+Financial Modeling applies advanced Excel techniques to common finance problems.
+The catalog includes data cleansing, formulas, formatting, cell protection,
+pivot tables, simulation, Solver, VBA macros and functions, revenue forecasts,
+internal budgets, projected GAAP financial statements, cost of capital, and
+intrinsic stock valuation.
+
+## Excel and Anthropic Certifications
+
+My Bentley work also includes advanced Excel modeling practice through FI 631,
+including data preparation, pivot tables, financial models, forecasting, and
+valuation workflows. I also completed Anthropic certification work covering
+Claude 101, AI Fluency: Framework & Foundations, and Introduction to Claude
+Cowork. Together, these experiences strengthen my ability to combine financial
+analysis, spreadsheet modeling, and responsible AI-assisted work.
+
+## Sources
+
+- [Bentley Graduate Course Catalog - Computer Information Systems](https://catalog.bentley.edu/graduate/graduate-courses/cs/)
+- [Bentley Graduate Course Catalog - Graduate Interdisciplinary](https://catalog.bentley.edu/graduate/graduate-courses/gr/)
+- [Bentley Graduate Course Catalog - Accounting](https://catalog.bentley.edu/graduate/graduate-courses/ac/)
+- [Bentley Graduate Course Catalog - Finance](https://catalog.bentley.edu/graduate/graduate-courses/fi/)

@@ -1,0 +1,70 @@
+---
+title: "Research Assistant / Analyst"
+format: html
+editor: visual
+---
+
+# Research Assistant / Analyst
+
+My research assistant and analyst work combines data collection, research
+workflow automation, data quality, and interactive reporting. The summaries
+below describe the types of work I completed; project files and research data
+are intentionally not published on this portfolio.
+
+## Research discovery and publication data
+
+I developed tools to support faculty and publication research, including
+searching scholarly and open-access sources, collecting publication metadata,
+and assembling results into structured files for review. This work required
+handling inconsistent source formats, organizing large result sets, and
+separating usable records from errors or incomplete results.
+
+## Research data applications
+
+I supported a BEWAD research assistant project through an R Shiny application
+that brings together research data, faculty information, images, and other
+project resources in an interactive interface. I also worked with the
+application's reproducible package environment and deployment structure,
+including relative file paths, embedded data resources, and testing before
+deployment.
+
+## Web and database workflow support
+
+My work included web-facing research tools and data workflows that connect
+collection, processing, and presentation. I used structured outputs and
+repeatable scripts to make research results easier to inspect, update, and
+reuse, while documenting project organization and troubleshooting steps for
+future maintenance.
+
+## Educational web applications for professors and students
+
+I also created interactive web applications to support professors who want to
+bring active learning into their courses. **GridGame** turns an economics and
+market-structure exercise into a browser-based experience where students can
+make decisions, submit bids, view supply-and-demand feedback, and review game
+results. The application includes student-facing gameplay as well as instructor
+workflow support, helping faculty organize classroom sessions and use results
+as a basis for discussion.
+
+I developed **DiceLetterGame** as another learning-focused web application that
+uses game mechanics to encourage participation, practice, and immediate
+feedback. These projects strengthened my experience translating instructional
+goals into accessible interfaces, designing student workflows, and building
+interactive tools that professors can use alongside their teaching materials.
+The applications and their source code remain in the shared research folder
+and are intentionally summarized rather than published here.
+
+## Research analyst skills
+
+- Research data collection and source evaluation
+- Data cleaning, validation, and structured output creation
+- Automation for repetitive research and publication-search tasks
+- R Shiny application development and deployment preparation
+- Educational web application development for faculty and students
+- Interactive game design, instructor workflows, and student feedback systems
+- Documentation, reproducibility, and workflow troubleshooting
+- Communicating technical findings through interactive tools and summaries
+
+> **Portfolio note:** The underlying research assistant projects, datasets,
+> results, and application source code remain in the shared working folder and
+> are not included or linked here.

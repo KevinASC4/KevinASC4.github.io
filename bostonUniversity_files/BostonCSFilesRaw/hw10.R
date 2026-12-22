@@ -13,8 +13,10 @@ kable(data.frame(Outcome = outcomes, Probability = probabilities), format = "mar
 # Histogram data
 hist_data <- rep(outcomes, times = round(probabilities * 100))
 
-# Save histogram with line to a PNG file
-png("images/probability_histogram-HW10-METCS544.png", width = 700, height = 500)
+# Save histogram with line to the repository image folder when rendered from
+# pages/education/boston/METCS544_hw10.qmd.
+dir.create("../../../images", showWarnings = FALSE, recursive = TRUE)
+png("../../../images/probability_histogram-HW10-METCS544.png", width = 700, height = 500)
 hist(hist_data, 
      breaks = length(outcomes), 
      col = "skyblue", 

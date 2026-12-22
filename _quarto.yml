@@ -10,11 +10,15 @@ website:
     left:
       - href: index.qmd
         text: Home
-      - href: about.qmd
+      - href: pages/profile/about.qmd
         text: About Me
-      - href: nyt.qmd
+      - href: pages/spotlights/nyt.qmd
         text: NYT Article Spotlight
-      - href: syracuseUniversity.qmd
+      - href: pages/education/syracuseUniversity.qmd
         text: Syracuse University
-      - href: bostonUniversity.qmd
+      - href: pages/education/bostonUniversity.qmd
         text: Boston University
+      - href: pages/education/bentleyUniversity.qmd
+        text: Bentley University
+      - href: pages/research/researchAssistantAnalyst.qmd
+        text: Research Assistant / Analyst

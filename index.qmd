@@ -14,23 +14,28 @@ editor: visual
 # Welcome to My Portfolio
 
 ::: {figure}
-![Profile Picture](images/Convention-Photo-KALS.jpg){width="100%"} <!-- Adjusted to take full width --> Caption: This was taken during my fraternity convention in 2023.
+![Profile Picture](images/IMG_5584.jpeg){width="100%"} <!-- Adjusted to take full width --> Caption: Professional profile photograph.
 :::
 
 ## About Me
 
-Hello! I'm **Kevin Lopez**, a **Computer Science** graduate from **Syracuse University** and a current **Applied Data Analytics** master's student at **Boston University**. I have experience in **data science, software engineering, and machine learning**.
+Hello! I'm **Kevin Lopez**, a **Computer Science** graduate from **Syracuse University** and a graduate of Boston University's Metropolitan College, where I completed an **M.S. in Applied Data Analytics**. I am currently pursuing an **M.S. in Accounting** and an **MBA** at **Bentley University**. My work combines accounting, analytics, software engineering, machine learning, and data-driven decision-making.
+
+Through my Bentley coursework and professional projects, I am developing stronger skills in financial reporting, business processes and controls, financial modeling, managerial statistics, data analytics, and responsible use of AI in business.
 
 Feel free to explore my other pages below!
+
+-   [Bentley University Coursework](pages/education/bentleyUniversity.qmd) - View my current M.S. in Accounting and MBA coursework
+-   [Research Assistant / Analyst](pages/research/researchAssistantAnalyst.qmd) - Read summaries of my research and analytics work
 
 ------------------------------------------------------------------------
 
 ## 🔗 Quick Links
 
 -   🔥 [My GitHub Repository](https://github.com/KevinASC4) - Access all my projects and coursework\
--   🎓 [Syracuse University Projects](syracuseUniversity.qmd) - View my work from Syracuse University\
--   🎓 [Boston University Projects](bostonUniversity.qmd) - View my work from Boston University
--   📂 [New York Times Article](nyt.qmd) - View this article about me
+-   🎓 [Syracuse University Projects](pages/education/syracuseUniversity.qmd) - View my work from Syracuse University\
+-   🎓 [Boston University Projects](pages/education/bostonUniversity.qmd) - View my completed M.S. in Applied Data Analytics work
+-   📂 [New York Times Article](pages/spotlights/nyt.qmd) - View this article about me
 
 ------------------------------------------------------------------------
 
